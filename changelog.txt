@@ -125,7 +125,13 @@ Update icon since Dunefolk Blademaster changed and can't be used
 3/29/24
 ----------------------------------
 - Port to wesnoth 1.18
-- Replace IPF icon with prebaked one. they keep updated the sprites :'(
+- Replace IPF icon with prebaked one. they keep updating the sprites :'(
 - misc typos
 - allow displaying multiple weapon types
 - added maintenance tools to git repo (and _server.ign)
+
+1.5.0
+12/12/26
+----------------------------------
+- Port to wesnoth 1.20
+- add better maintenance tool, not in _server.ign this time
